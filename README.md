@@ -26,7 +26,6 @@
 
 ```json
 {
-{
   "name": "Paule Macedo",
   "pronouns": ["He/Him", "They/Them"],
   "studying": "Computer Science",
