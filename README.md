@@ -90,7 +90,7 @@
 <div align="center">
     <div>
         <img alt="Paule Macedo's GitHub Streak" width="53%" src="https://paule-streaks.vercel.app/?user=paulemacedo&theme=tokyonight">
-        <img alt="Paule Macedo's Top Langs" width="38%" src="https://github-readme-stats.vercel.app/api/top-langs?username=paulemacedo&theme=tokyonight&show_icons=true&locale=en&layout=compact&exclude_repo=BytedeSabor">
+        <img alt="Paule Macedo's Top Langs" width="38%" src="https://github-stats-extended.vercel.app/api/top-langs?username=paulemacedo&theme=tokyonight&show_icons=true&locale=en&layout=compact&exclude_repo=BytedeSabor">
     </div>
 </div>
 
@@ -98,7 +98,7 @@
 <!-- Trophies -->
 ### [![Trophies](./Assets/Titles/Trophies.png)](https://github.com/paulemacedo#-3) <img align="center" alt="line" src="./Assets/line.gif" width="900" height="1"/>
 <div align="center">
-   <img alt="Paule Macedo's Trophy" src="https://github-profile-trophy.vercel.app/?username=paulemacedo&theme=tokyonight&rank=-C,-B,-?&column=-1">
+   <img alt="Paule Macedo's Trophy" src="https://trophygithubreadmelang.cybee.dpdns.org/?username=paulemacedo&theme=tokyonight&rank=-C,-B,-?&column=-1">
 </div>
 
 <img align="center" alt="line" src="./Assets/line.gif" width="900" height="1"/>
