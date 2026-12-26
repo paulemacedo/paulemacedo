@@ -26,11 +26,13 @@
 
 ```json
 {
+{
   "name": "Paule Macedo",
   "pronouns": ["He/Him", "They/Them"],
-  "studying": "Computer Science at IBMR",
-  "learning": ["Linux", "Networking", "Cybersecurity"],
-  "goals": "Cybersecurity internship"
+  "studying": "Computer Science",
+  "interests": ["Cybersecurity", "Linux", "Networking", "Full Stack Development"],
+  "seeking": ["Internship", "Junior Positions"],
+  "long_term_focus": ["Red Team", "AppSec"]
 }
 ```
 
